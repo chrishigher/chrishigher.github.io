@@ -1,0 +1,15 @@
+title: "Chrishigher's Blog"
+description: "Insights on AI, data analytics, and enterprise digital transformation"
+url: "https://chrishigher.github.io"
+baseurl: ""
+plugins:
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+theme: minima
+
+# SEO 优化
+lang: zh-CN
+
+# 时区
+timezone: Asia/Shanghai
